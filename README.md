@@ -1,12 +1,17 @@
-# Little Harbor
+# Little Harbor Games
 
-The website for **Little Harbor**, a cosy, toy-like harbour game: decorate boats, dress up your
-crew, adopt pets, sail, fish and play at the beach.
+The website for our games, at https://www.littleharbor.no (GitHub Pages, plain HTML and CSS).
 
-Published with GitHub Pages:
+| Page | What it is |
+| --- | --- |
+| `index.html` | All the games |
+| `dino-royale.html`, `little-harbor.html`, `little-tracks.html` | One page per game |
+| `support.html` | Questions and answers, one section per game (`support.html#little-tracks`) |
+| `privacy.html` | The privacy policy for all games |
 
-- Home: https://haxica.github.io/littleharbor/
-- Support: https://haxica.github.io/littleharbor/support.html
-- Privacy policy: https://haxica.github.io/littleharbor/privacy.html
+The App Store links to these addresses, so keep the file names and the `#` names.
+
+A new game needs a card on `index.html`, its own page, a tile and a section on `support.html`, a
+line in the footers, and a look at whether `privacy.html` still tells the truth.
 
 Questions, bugs and ideas: [open an issue](https://github.com/haxica/littleharbor/issues/new).

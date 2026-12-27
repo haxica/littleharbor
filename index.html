@@ -3,147 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Little Harbor</title>
-  <meta name="description" content="Little Harbor is a cosy, toy-like harbour game: decorate boats, dress up your crew, adopt pets, sail, fish and cruise to the islands, the Candy Coast, Spooky Shores and the Neon Coast.">
+  <meta name="theme-color" content="#0d0f1a">
+  <title>Little Harbor Games</title>
+  <meta name="description" content="Playful games for iPhone, iPad and the browser: Dino Royale, Little Harbor and Little Tracks. No ads and no tracking.">
   <link rel="icon" href="favicon.ico?v=3" sizes="any">
   <link rel="icon" href="icon-192.png?v=3" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
-<body>
-  <header>
-    <h1>Little Harbor</h1>
-    <p>Sail, fish and make yourself at home in a cosy little harbour.</p>
-    <div class="store">
-      <a href="https://apps.apple.com/app/id6824686280" aria-label="Download Little Harbor on the App Store">
-        <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="160" height="54">
-      </a>
-      <a class="play" href="https://haxica.github.io/little-harbor-app/">Play in your browser</a>
-    </div>
-    <nav>
-      <a href="./" aria-current="page">Home</a>
-      <a href="little-tracks.html">Little Tracks</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+<body style="--accent: #a78bfa">
+  <header class="top">
+    <a class="brand" href="./">Little Harbor <span>Games</span></a>
+    <nav><a href="./" aria-current="page">Games</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   </header>
 
-  <main>
-    <img class="hero" src="images/title.png" alt="The Little Harbor title screen: the crew and a puppy on the jetty in front of the harbour, with a big Play button.">
-
-    <h2>About the game</h2>
-    <p>
-      Little Harbor is a cosy, toy-like harbour game. Decorate houseboats, build your own boats, dress
-      up your crew and adopt cute pets. Sail out to sea to fish, trade your catch in sunny, jungle and
-      snowy ports and buy houses to furnish. Then board the cruise ship in your own harbour and sail
-      across the ocean to the islands, the Candy Coast, Spooky Shores and the Neon Coast, where people have quests for you. There's no score
-      and no rush, just tapping, dragging and playing pretend.
-    </p>
-
-    <div class="shots">
-      <img src="images/harbour.png" alt="The harbour: colourful houses and shops along the quay, and boats in their berths.">
-      <img src="images/boat.png" alt="Aboard a houseboat, with furniture to drag in from the tray.">
-      <img src="images/fish.png" alt="Out at sea, towing a trawl along the seabed.">
-      <img src="images/pets.png" alt="The pet shop: choosing a puppy's fur, markings and collar.">
+  <main class="home">
+    <div class="intro"><h1>Little games with big worlds</h1><p>For iPhone, iPad and the browser. No ads, no accounts, no tracking.</p></div>
+    <div class="cards">
+    <article class="card wide" style="--accent: #8be04e">
+      <a class="shot" href="dino-royale.html" tabindex="-1" aria-hidden="true"><img src="images/dino-gulp.jpg" alt=""></a>
+      <div class="about">
+        <div class="title"><img src="images/dino-royale-icon.jpg" alt="" width="84" height="84"><h2><a href="dino-royale.html">Dino Royale</a></h2></div>
+        <p>Float down in a parachute egg, eat to grow, and outlast 19 other dinos on a colourful island. Play alone, with friends, or with anyone.</p>
+        <div class="get"><span class="soon">Coming soon to iPhone and iPad</span><a class="button" href="https://dino-bash.fly.dev">Play in your browser</a></div>
+        <div class="links"><a href="dino-royale.html">About the game</a><a href="support.html#dino-royale">Support</a></div>
+      </div>
+    </article>
+    <article class="card" style="--accent: #4cc3ff">
+      <a class="shot" href="little-harbor.html" tabindex="-1" aria-hidden="true"><img src="images/harbour.png" alt=""></a>
+      <div class="about">
+        <div class="title"><img src="images/little-harbor-icon.jpg" alt="" width="84" height="84"><h2><a href="little-harbor.html">Little Harbor</a></h2></div>
+        <p>Decorate houseboats, dress up your crew, adopt pets and cruise across the ocean to candy, spooky and neon coasts.</p>
+        <div class="get"><a class="badge" href="https://apps.apple.com/app/id6824686280" aria-label="Download Little Harbor on the App Store"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="160" height="54"></a><a class="button" href="https://haxica.github.io/little-harbor-app/">Play in your browser</a></div>
+        <div class="links"><a href="little-harbor.html">About the game</a><a href="support.html#little-harbor">Support</a></div>
+      </div>
+    </article>
+    <article class="card" style="--accent: #ffc53d">
+      <a class="shot" href="little-tracks.html" tabindex="-1" aria-hidden="true"><img src="images/tracks-meadow.png" alt=""></a>
+      <div class="about">
+        <div class="title"><img src="images/little-tracks-icon-512.jpg" alt="" width="84" height="84"><h2><a href="little-tracks.html">Little Tracks</a></h2></div>
+        <p>Lay track, bridges and tunnels, watch cranes load ships and lorries, and share one railway over your home Wi-Fi.</p>
+        <div class="get"><a class="badge" href="https://apps.apple.com/app/id6835801772" aria-label="Download Little Tracks on the App Store"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="160" height="54"></a><a class="button" href="https://haxica.github.io/little-tracks-app/">Play in your browser</a></div>
+        <div class="links"><a href="little-tracks.html">About the game</a><a href="support.html#little-tracks">Support</a></div>
+      </div>
+    </article>
     </div>
-
-    <h2>Across the ocean</h2>
-    <p>
-      Cruise over the globe on the Ocean Dream to four islands: Coral Bay with its boats to sail,
-      Ember Isle under a smoking volcano, Bamboo Bay among the cherry blossom, and icy Frostbite
-      Floe. The people there need your help, from landing a giant lava fish to netting a huge sea
-      snake.
-    </p>
-
-    <div class="shots">
-      <img src="images/globe.png" alt="The cruise ship sailing over the globe from Big Bay City to Coral Bay.">
-      <img src="images/coral.png" alt="Coral Bay from above: the cruise ship, the island boats and the shops along the beach.">
-      <img src="images/ember.png" alt="Ember Isle: stone houses under a volcano with lava flowing down, and a scientist with a quest.">
-      <img src="images/bamboo.png" alt="Bamboo Bay: wooden houses, bamboo and cherry blossom, and a gardener with a quest.">
-      <img src="images/snake.png" alt="A huge green sea dragon snake swimming under the boat.">
-      <img src="images/lava.png" alt="The giant lava fish swimming deep below the boat by Ember Isle.">
-    </div>
-
-    <h2>The Candy Coast</h2>
-    <p>
-      Save up and the Ocean Dream will take you on to the sweetest place on the globe: Gumdrop Bay
-      with its candy houses, Lollipop Lagoon, Sundae Shores and Cocoa Cove, where the gingerbread
-      houses stand under chocolate mountains. Catch the gummy sharks, land Big Scoop, and dive for the
-      baker's golden cookies among the caramel jellyfish.
-    </p>
-
-    <div class="shots">
-      <img src="images/candy.png" alt="Gumdrop Bay from above: candy-coloured houses with lollipops on the hills, and boats along the pink sugar beach.">
-      <img src="images/cocoa.png" alt="Cocoa Cove: gingerbread houses under a chocolate mountain, giant cookies and the baker with a quest.">
-      <img src="images/cookies.png" alt="Diving for golden cookies under the boat, among caramel jellyfish.">
-    </div>
-
-    <h2>Spooky Shores</h2>
-    <p>
-      Under the moon lies a friendly Halloween world: Pumpkin Harbour with its pirate quay, Skeleton
-      Isle under a giant laughing skull, Ghost Island and Zombie Island. Catch glow-bone fish for a
-      skeleton captain, reel in Big Chomp, and dive for a little ghost's lost lanterns. And watch out
-      for the Kraken, and on the Candy Coast for the Gloop: tap them till they let go of your boat.
-    </p>
-
-    <div class="shots">
-      <img src="images/pumpkin.png" alt="Pumpkin Harbour by moonlight: wooden pirate shops on the quay, a castle on the hill and a pirate ship at its berth.">
-      <img src="images/skeleton.png" alt="Skeleton Isle: little houses under a giant laughing skull, with skeletons on the quay.">
-      <img src="images/lanterns.png" alt="Diving for a little ghost's lost lanterns on the seabed, among friendly ghost jellies.">
-      <img src="images/kraken.png" alt="The Kraken, a big purple octopus with yellow eyes, holding the boat in its arms.">
-    </div>
-
-    <h2>The Neon Coast</h2>
-    <p>
-      New in 1.4: a city of the future. Neon Harbour has a glass cruise terminal with a hologram
-      globe, monorails gliding between the towers and friendly robots on the quay. Sail on to
-      silver Chrome Isle, purple Laser Lagoon with its searchlights and hologram whale, and green
-      Solar Isle with its glass domes and wind turbines. The fish are robots too! Dive for Bolt's
-      lost power cells among the zapping robo jellies, reel in Pixel's Glitch Fish, and catch
-      Sunny's runaway nano fish. And between Laser Lagoon and Solar Isle, watch out for the
-      Megabot.
-    </p>
-
-    <div class="shots">
-      <img src="images/neon.png" alt="Neon Harbour from above: sleek white shops with glowing trims, futuristic towers behind, and neon boats at the quay.">
-      <img src="images/laser.png" alt="Laser Lagoon: purple towers and spires on the hills, sweeping searchlights and a hologram whale in the sky.">
-      <img src="images/cells.png" alt="Diving for glowing power cells on the seabed, among robot jellyfish.">
-      <img src="images/megabot.png" alt="The Megabot, a giant friendly robot with red eyes, holding the boat in its claws.">
-    </div>
-
-    <h2>What you can do</h2>
-    <ul>
-      <li>Make every boat your own with furniture and decor that react when you tap them.</li>
-      <li>Design and launch up to eight boats of your own in the shipyard.</li>
-      <li>Dress up your crew in the clothes shop, or make brand-new friends.</li>
-      <li>Adopt puppies, kittens, bunnies, hamsters, budgies and turtles.</li>
-      <li>Fish with a rod, a net, a trawl or a diver, and sell your catch.</li>
-      <li>Visit Sunny Sands, Parrot Cove, Snowpeak Fjord and Big Bay City.</li>
-      <li>Cruise from your own harbour across the ocean to the islands, the Candy Coast, Spooky Shores and the Neon Coast.</li>
-      <li>Help the people with a "!" over their head: catch a giant squid, piranhas, a giant lava fish, a sea snake, the Frost Pike, gummy sharks, Big Scoop and Big Chomp, scoop up twinkle fish and trash, dive for golden cookies, lanterns and power cells, and catch the Glitch Fish and the nano fish.</li>
-      <li>Break free from the Kraken, the Gloop and the Megabot, and win a toy of each.</li>
-      <li>Buy a house and furnish it like a doll's house.</li>
-      <li>Play by day, at sunset or under the stars, with up to four profiles for the whole family.</li>
-      <li>Play in English, German or Norwegian.</li>
-    </ul>
-
-    <h2>Other games</h2>
-    <p>From the makers of Little Harbor:</p>
-    <div class="games">
-      <a class="game" href="little-tracks.html">
-        <img src="images/little-tracks-icon.png" alt="">
-        <div>
-          <strong>Little Tracks</strong>
-          <span>Build a railway, set the trains running, and watch cranes load ships and lorries.</span>
-        </div>
-      </a>
-    </div>
-
-    <p class="note">No ads and no personal data collected. In the app, the Candy Coast, Spooky Shores and the Neon Coast are optional one-time purchases, behind a grown-ups' check. See the <a href="privacy.html">privacy policy</a>.</p>
   </main>
 
   <footer>
-    &copy; 2026 Little Harbor &middot; <a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy policy</a>
+    <div><a href="dino-royale.html">Dino Royale</a><a href="little-harbor.html">Little Harbor</a><a href="little-tracks.html">Little Tracks</a></div>
+    <div><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></div>
+    <small>&copy; 2026 Little Harbor Games</small>
   </footer>
 </body>
 </html>
